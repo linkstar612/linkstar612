@@ -25,9 +25,9 @@ and the time to keep it maintained.
 |---|---|
 | [Ko-fi](https://ko-fi.com/hgmllc) | One-off or monthly, cards and PayPal |
 | [Patreon](https://www.patreon.com/cw/hgmllc) | Monthly |
-| [Stripe](https://buy.stripe.com/14A7sM9Sa3Shf1O2yr1Nu00) | One-off or monthly, no account needed |
 | [BOOTH](https://hgmllc.booth.pm/) | Japan |
-| [pixiv](https://www.pixiv.net/en/users/126719682) | Artwork, not a funding rail |
+
+Artwork lives on [pixiv](https://www.pixiv.net/en/users/126719682).
 
 Supporters are credited in the app's own Supporters tab, by name, and only if
 they ask to be. Nothing is gated behind a tier: every feature ships to everyone.
