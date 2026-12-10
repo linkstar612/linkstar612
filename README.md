@@ -1,25 +1,16 @@
-### Polyvox VRC
+### Polyvox
 
-Real-time speech transcription and translation for VRChat. It captures your
-microphone and your PC's audio, transcribes both locally on the GPU, translates
-them, and puts the result in VRChat's chatbox over OSC, on a desktop overlay,
-and on a tablet you can grab in VR. It handles both sides of a conversation,
-labels who said what, and shows how every line is pronounced.
+Polyvox does live captions and translation for VRChat. It listens to your mic and to everyone around you, transcribes both on your own GPU, translates them, and puts the lines in the chatbox, on a desktop overlay and on a panel you can grab in VR. It also tells people apart and shows how every line is pronounced, and Study turns the words you actually heard into flashcards
 
-Whisper, FireRedASR and Moonshine as selectable engines. 26 translation engines
-with latency-aware routing, including local ones that never leave your PC.
-Readings on every line: romaji, furigana, pinyin with colored tones, jyutping,
-Hangul romanization, IPA. Windows and Linux / Steam Deck.
+It runs on Windows and Linux, Steam Deck included. The app is free, Plus just adds hosted translation and an AI assistant for people who would rather not set up their own keys
 
-Tauri v2, Rust, React 19.
+[Website and docs](https://polyvox-1zg.pages.dev) · [Download](https://github.com/linkstar612/polyvox-releases/releases/latest) · [Discord](https://discord.gg/r89VPEyQme)
 
-**[github.com/linkstar612/polyvox-vrc](https://github.com/linkstar612/polyvox-vrc)**
+Built with Rust, Tauri v2 and React 19.
 
 ### Supporting the work
 
-Speech and translation models run on your own GPU, so there is no per-minute
-bill to pass on to you. Sponsorship covers hardware, code signing certificates,
-and the time to keep it maintained.
+Speech recognition runs on your own GPU, so there is no per-minute bill to pass on to you. Support pays for hardware, code signing and the time to keep it all maintained
 
 | Where | Good for |
 |---|---|
@@ -29,5 +20,4 @@ and the time to keep it maintained.
 
 Artwork lives on [pixiv](https://www.pixiv.net/en/users/126719682).
 
-Supporters are credited in the app's own Supporters tab, by name, and only if
-they ask to be. Nothing is gated behind a tier: every feature ships to everyone.
+Supporters show up on the wall in the app, by name, and only if they ask to be
