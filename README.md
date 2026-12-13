@@ -1,6 +1,6 @@
 ### Polyvox
 
-Polyvox does live captions and translation for VRChat. It listens to your mic and to everyone around you, transcribes both on your own GPU, translates them, and puts the lines in the chatbox, on a desktop overlay and on a panel you can grab in VR. It also tells people apart and shows how every line is pronounced, and Study turns the words you actually heard into flashcards
+Polyvox does live captions and translation for VRChat. It listens to your mic and to everyone around you, transcribes both on your own GPU, translates them, and puts the lines in the chatbox, on a desktop overlay and on a panel you can grab in VR. It also tells people apart and shows how to say every line, and Study turns the words you actually heard into flashcards
 
 It runs on Windows and Linux, Steam Deck included. The app is free, Plus just adds hosted translation and an AI assistant for people who would rather not set up their own keys
 
